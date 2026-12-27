@@ -1,0 +1,118 @@
+@import "tailwindcss";
+
+@theme {
+  /* Brand & Semantic Colors from FoodieHub Stitch Design */
+  --color-brand-orange: #F66018;
+  --color-brand-cream: #FFFBF5;
+
+  --color-success: #15803D;
+  --color-on-success: #FFFFFF;
+  --color-success-container: #DCFCE7;
+  --color-on-success-container: #14532D;
+
+  --color-warning: #B45309;
+  --color-on-warning: #FFFFFF;
+  --color-warning-container: #FEF3C7;
+  --color-on-warning-container: #78350F;
+
+  /* Light Palette */
+  --color-light-primary: #A33900;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #FFEDE7;
+  --color-light-on-primary-container: #5A1C00;
+
+  --color-light-secondary: #BB0112;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #FFDAD6;
+  --color-light-on-secondary-container: #690005;
+
+  --color-light-tertiary: #005DA8;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #D4E3FF;
+  --color-light-on-tertiary-container: #00315D;
+
+  --color-light-error: #BA1A1A;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FFDAD6;
+  --color-light-on-error-container: #93000A;
+
+  --color-light-background: #FDF9F3;
+  --color-light-on-background: #1C1C18;
+  --color-light-surface: #FDF9F3;
+  --color-light-surface-dim: #DDDAD4;
+  --color-light-surface-bright: #FDF9F3;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #F7F3ED;
+  --color-light-surface-container: #F1EDE7;
+  --color-light-surface-container-high: #EBE8E2;
+  --color-light-surface-container-highest: #E6E2DC;
+  --color-light-on-surface: #1C1C18;
+  --color-light-surface-variant: #FFDBCE;
+  --color-light-on-surface-variant: #5A4138;
+  --color-light-outline: #8E7166;
+  --color-light-outline-variant: #E2BFB2;
+
+  /* Typography */
+  --font-display: "Alata", sans-serif;
+  --font-headline: "Alata", sans-serif;
+  --font-title: "Instrument Sans", sans-serif;
+  --font-body: "Instrument Sans", sans-serif;
+  --font-label: "Instrument Sans", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+
+  /* Spacing aliases matching design tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 48px;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    font-family: var(--font-body);
+  }
+
+  button,
+  a,
+  input,
+  select,
+  textarea {
+    outline-color: var(--color-light-primary);
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  select:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+.font-headline-display {
+  font-family: var(--font-headline);
+  letter-spacing: -0.015em;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}

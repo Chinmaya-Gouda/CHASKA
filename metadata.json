@@ -1,0 +1,6 @@
+{
+  "name": "FoodieHub",
+  "description": "Connect with neighborhood kitchens in Austin. Manage your FoodieHub profile, track live deliveries, save favorite dishes, and order warm meals fast.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
